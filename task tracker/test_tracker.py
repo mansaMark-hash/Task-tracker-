@@ -137,7 +137,7 @@ class TestStorage(unittest.TestCase):
         task["extra_field"] = "preserved"
         tracker.save_tasks(tasks, self.path)
         self.assertEqual(tracker.load_tasks(self.path), tasks)
-        self.assertEqual(json.loads(self.path.read_text()), tasks)
+        self.assertEqual(json.loads(self.path.read_text(encoding="utf-8")), tasks)
         self.assertEqual(list(self.path.parent.glob("*.tmp")), [])
 
     def test_invalid_json_and_schema_rejected(self):
