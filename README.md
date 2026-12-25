@@ -16,7 +16,7 @@ Originally created by Mansa Mark following the [roadmap.sh Task Tracker project]
 ## Quick start (Kali Linux)
 
 ```bash
-git clone -b portfolio-upgrade https://github.com/mansaMark-hash/Task-tracker-.git
+git clone https://github.com/mansaMark-hash/Task-tracker-.git
 cd "Task-tracker-/task tracker"
 python3 tracker.py --help
 ```
